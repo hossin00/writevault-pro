@@ -1,0 +1,27 @@
+{
+  "name": "WriteVault Pro",
+  "short_name": "WriteVault",
+  "description": "AI writing assistant and document editor.",
+  "start_url": "/writevault-pro/",
+  "scope": "/writevault-pro/",
+  "display": "standalone",
+  "background_color": "#080810",
+  "theme_color": "#6366f1",
+  "categories": [
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/writevault-pro/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/writevault-pro/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
